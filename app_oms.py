@@ -379,7 +379,7 @@ with col_title:
     )
 
     st.write(
-        "**OMS uitklappen:** Zet een exportbestand uit de onlilne OMS omgeving (Excel-tabel) om naar een Excel-bestand "
+        "**OMS uitklappen:** Zet een exportbestand (Excel-tabel) uit oms.aquon.nl om naar een Excel-bestand "
         "waarin per regel één combinatie staat van meetpunt, maand en stof. "
         "Dit is handig als je het OMS-bestand in Excel wilt aanpassen "
         "in plaats van online in oms.aquon.nl.\n\n"
