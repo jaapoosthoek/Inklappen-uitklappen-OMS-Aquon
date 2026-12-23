@@ -391,18 +391,28 @@ with col_image:
         / "illustratie.png"
     )
 
-    if image_path.is_file():
+    # Extra ruimte links van de afbeelding
+    # Hierdoor komt de afbeelding verder naar rechts.
 
-        st.image(
-            str(image_path),
-            width=150
-        )
+    ruimte_links, afbeelding = st.columns(
+        [3, 1],
+        vertical_alignment="center"
+    )
 
-    else:
+    with afbeelding:
 
-        st.warning(
-            "Illustratie niet gevonden."
-        )
+        if image_path.is_file():
+
+            st.image(
+                str(image_path),
+                width="stretch"
+            )
+
+        else:
+
+            st.warning(
+                "Illustratie niet gevonden."
+            )
 
 
 # ============================================================
