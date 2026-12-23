@@ -380,7 +380,7 @@ with col_title:
 
     st.write(
         "**OMS uitklappen:** Zet een OMS-bestand (tabelformaat) om naar een bestand "
-        "waarin per regel één meetpunt, maand en stof staan. "
+        "waarin per regel één combinatie van meetpunt, maand en stof staat. "
         "Dit is handig als je het OMS-bestand in Excel wilt aanpassen "
         "in plaats van online in OMS.\n\n"
         "**OMS inklappen:** Zet het regelgewijs opgebouwde bestand na bewerking "
