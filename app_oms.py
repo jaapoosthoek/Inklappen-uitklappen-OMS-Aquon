@@ -379,8 +379,9 @@ with col_title:
     )
 
     st.write(
-        "Klap aanvraagregels uit of voeg "
-        "uitgeklapte OMS-regels weer samen."
+        "Uitklappen: zet een OMS-bestand (tabel-formaat) om in een bestand dat per regel één meepunt, maand, stof toont"
+        "dit is wel een handig als je het OMS-bestand in Excel wilt aanpassen in plaats van online in OMS."
+        "Inklappen: na het werk in Excel zet je het regelgewijs opgebouwde bestand weer terug naar het tabel-formaat dat je in de online omgeving van OMS kan importeren"
     )
 
 
