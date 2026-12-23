@@ -400,7 +400,7 @@ with col_image:
     # Hierdoor komt de afbeelding verder naar rechts.
 
     ruimte_links, afbeelding = st.columns(
-        [2.5, 1],
+        [2, 1],
         vertical_alignment="center"
     )
 
