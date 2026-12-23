@@ -395,7 +395,7 @@ with col_image:
 
         st.image(
             str(image_path),
-            width="stretch"
+            width=150
         )
 
     else:
