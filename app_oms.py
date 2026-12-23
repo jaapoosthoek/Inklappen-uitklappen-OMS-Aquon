@@ -379,9 +379,13 @@ with col_title:
     )
 
     st.write(
-        "OMS uitklappen: zet een OMS-bestand (tabel-formaat) om in een bestand dat per regel één meepunt, maand, stof toont"
-        "dit is wel een handig als je het OMS-bestand in Excel wilt aanpassen in plaats van online in OMS.\n"
-        "OMS inklappen: na het werk in Excel zet je het regelgewijs opgebouwde bestand weer terug naar het tabel-formaat dat je in de online omgeving van OMS kan importeren"
+        "**OMS uitklappen:** Zet een OMS-bestand (tabelformaat) om naar een bestand "
+        "waarin per regel één meetpunt, maand en stof staan. "
+        "Dit is handig als je het OMS-bestand in Excel wilt aanpassen "
+        "in plaats van online in OMS.\n\n"
+        "**OMS inklappen:** Zet het regelgewijs opgebouwde bestand na bewerking "
+        "in Excel weer terug naar het tabelformaat dat je in de online "
+        "omgeving van OMS kunt importeren."
     )
 
 
