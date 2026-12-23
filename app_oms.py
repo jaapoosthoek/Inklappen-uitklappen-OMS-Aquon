@@ -379,10 +379,10 @@ with col_title:
     )
 
     st.write(
-        "**OMS uitklappen:** Zet een OMS-bestand (tabelformaat) om naar een bestand "
-        "waarin per regel één combinatie van meetpunt, maand en stof staat. "
+        "**OMS uitklappen:** Zet een exportbestand uit de onlilne OMS omgeving (Excel-tabel) om naar een Excel-bestand "
+        "waarin per regel één combinatie staat van meetpunt, maand en stof. "
         "Dit is handig als je het OMS-bestand in Excel wilt aanpassen "
-        "in plaats van online in OMS.\n\n"
+        "in plaats van online in oms.aquon.nl.\n\n"
         "**OMS inklappen:** Zet het regelgewijs opgebouwde bestand na bewerking "
         "in Excel weer terug naar het tabelformaat dat je in de online "
         "omgeving van OMS kunt importeren."
